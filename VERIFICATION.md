@@ -1,8 +1,8 @@
 # Repository verification
 
-Verification was performed on 7 November 2026 in the preparation environment.
+## Previous verification record
 
-## Checks completed
+The Labs 1 to 6 checks below were recorded on 7 November 2026 in the preparation environment.
 
 | Check | Result |
 |---|---|
@@ -13,7 +13,7 @@ Verification was performed on 7 November 2026 in the preparation environment.
 | Lab 6 tokenization, chunking, metrics and FAQ checks | Completed where dependencies were available |
 | Lab 6 five guided scenario scripts | Completed |
 | Lab 6 TF IDF retrieval evaluation | Completed for all three chunking strategies |
-| Lab 6 Sentence Transformers evaluation | Not run, package and model were unavailable in this environment |
+| Lab 6 Sentence Transformers evaluation | Not run, package and model were unavailable in that environment |
 | Interactive chatbot transcripts | Captured separately in the Lab 6 folder |
 
 ## Lab 6 TF IDF results
@@ -30,8 +30,21 @@ The 40 word window with 10 word overlap was selected using development results. 
 
 ## Embedding limitation
 
-The `sentence-transformers` package and pretrained model were unavailable in the preparation environment. Embedding scripts retain the real model implementation and print a clear not run message when the dependency is missing. No embedding scores or semantic improvements are claimed. Install the packages in `requirements.txt` and allow the first model download before running the embedding experiments.
+The sentence-transformers package and pretrained model were unavailable in the earlier preparation environment. Embedding scripts retain the real model implementation and print a clear not run message when the dependency is missing. No embedding scores or semantic improvements are claimed. Install the packages in requirements.txt and allow the first model download before running the embedding experiments.
 
-## Interactive scripts
+## Lab 7 verification
 
-`guided_chatbot.py` and `document_chatbot.py` require terminal input. Their sample transcripts are included as text files.
+Lab 7 was added on 15 December 2026. The following checks were run against the new Lab 7 Python program:
+
+| Check | Result |
+|---|---|
+| Text cleaning and tokenization | Passed |
+| Keyword classification | Passed |
+| BFS shortest path to IT Department | Passed |
+| Unknown query safe fallback | Passed |
+| Bidirectional graph edges | Passed |
+| Demo with three recognized queries and one unknown query | Completed |
+
+All five automated tests passed. Captured results are stored in `Lab Week 07/Lab 07/outputs/`.
+
+The Lab 7 verification does not represent a fresh rerun of every previous lab. The earlier Labs 1 to 6 verification record remains dated 7 November 2026.
