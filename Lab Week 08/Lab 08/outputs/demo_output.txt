@@ -1,0 +1,49 @@
+Student query: I need help finding a book in the library
+Clean tokens: ['finding', 'book', 'library']
+Detected service: Library
+BFS route: Helpdesk -> Library
+Path length: 1 edge(s)
+BFS trace:
+  Visited: Helpdesk | Queue size: 0
+  Visited: Administration Office | Queue size: 1
+  Visited: Library | Queue size: 2
+Assistant: For books, borrowing, returns, or library facilities, visit the Library desk. Ask staff about current opening hours.
+Note: This is a classroom demonstration, not official university advice.
+============================================================================
+
+Student query: Where is the registration office for semester enrollment?
+Clean tokens: ['registration', 'office', 'semester', 'enrollment']
+Detected service: Registration Office
+BFS route: Helpdesk -> Administration Office -> Registration Office
+Path length: 2 edge(s)
+BFS trace:
+  Visited: Helpdesk | Queue size: 0
+  Visited: Administration Office | Queue size: 1
+  Visited: Library | Queue size: 2
+  Visited: Registration Office | Queue size: 2
+Assistant: For student registration or enrollment questions, contact the Registration Office. Confirm deadlines and required documents with staff.
+Note: This is a classroom demonstration, not official university advice.
+============================================================================
+
+Student query: How can I pay my semester fee voucher?
+Clean tokens: ['pay', 'semester', 'fee', 'voucher']
+Detected service: Accounts Office
+BFS route: Helpdesk -> Administration Office -> Accounts Office
+Path length: 2 edge(s)
+BFS trace:
+  Visited: Helpdesk | Queue size: 0
+  Visited: Administration Office | Queue size: 1
+  Visited: Library | Queue size: 2
+  Visited: Registration Office | Queue size: 2
+  Visited: Accounts Office | Queue size: 1
+Assistant: For fee, payment, voucher, or dues questions, contact the Accounts Office. Verify amounts and deadlines with authorized staff.
+Note: This is a classroom demonstration, not official university advice.
+============================================================================
+
+Student query: Can you tell me the campus swimming pool timings?
+Clean tokens: ['campus', 'swimming', 'pool', 'timings']
+Detected service: Unknown
+BFS route: Not searched
+Assistant: Sorry, I could not identify the correct service. Please visit the Helpdesk and ask a university staff member.
+Note: This is a classroom demonstration, not official university advice.
+============================================================================
