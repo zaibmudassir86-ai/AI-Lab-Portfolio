@@ -1,4 +1,4 @@
-# Python code index, Labs 1 to 7
+# Python code index, Labs 1 to 8
 
 This index maps practical task requirements to source files. Written tasks such as explanations, comparisons and reflections are covered in the corresponding reports where a separate program is not required by the manual.
 
@@ -71,3 +71,17 @@ Folder: `Lab Week 07/Lab 07/`
 - `outputs/test_results.txt`: captured test results.
 
 See the Lab 7 README for setup and run commands.
+
+## Lab Week 08, Lab 08
+
+Folder: Lab Week 08/Lab 08/
+
+- student_campus_guide.py: query cleaning, tokenization, four-service keyword classification, six-node campus graph, BFS route and trace, response, unknown and ambiguous-query fallback, and PEAS comments.
+- test_student_campus_guide.py: six automated tests covering text cleaning, four service categories, BFS shortest route, unknown query fallback, ambiguous query fallback, and graph edge symmetry.
+- report.md: PEAS table, environment properties, graph, NLP and BFS explanations, mapping to Labs 1 to 7, test cases, limitations and reflection.
+- MIDTERM_CHECKLIST.md: short mid-term and viva revision checklist.
+- campus_graph.txt: text representation of the campus map.
+- outputs/demo_output.txt: output for three recognized queries and one unknown query.
+- outputs/test_results.txt: captured results for all six passing tests.
+
+See the Lab 8 README for setup and run commands.
