@@ -1,6 +1,6 @@
 # Artificial Intelligence Lab Portfolio
 
-A collection of practical assignments for the **BS Artificial Intelligence** course. This repository contains Labs 1 to 7, with each lab kept in its own weekly folder.
+A collection of practical assignments for the **BS Artificial Intelligence** course. This repository contains Labs 1 to 8, with each lab kept in its own weekly folder.
 
 **Student:** Syed Mudassir Zaib  
 **Course:** Artificial Intelligence Lab, CAI601400  
@@ -17,6 +17,7 @@ A collection of practical assignments for the **BS Artificial Intelligence** cou
 | 05 | Adversarial search | Minimax, Alpha Beta pruning and leaf evaluation counts | [Lab Week 05](Lab%20Week%2005/Lab%2005/) |
 | 06 | NLP fundamentals | Tokenization, chunking, TF IDF, sentence embeddings and retrieval | [Lab Week 06](Lab%20Week%2006/Lab%2006/) |
 | 07 | Integrated revision | Campus Helpdesk Assistant, keyword matching, BFS, PEAS and tests | [Lab Week 07](Lab%20Week%2007/Lab%2007/) |
+| 08 | Mid-term integrated practical | Student Campus Guide, keyword matching, BFS, PEAS and tests | [Lab Week 08](Lab%20Week%2008/Lab%2008/) |
 
 Each lab folder contains its own README, Python source files, supporting data, captured outputs where available, and a report. The [Python task index](TASK_CODE_INDEX.md) maps practical requirements to source files. The portfolio contains 37 Python source files. See [VERIFICATION.md](VERIFICATION.md) for verification notes.
 
@@ -31,7 +32,7 @@ cd AI-Lab-Portfolio
 
 ### 2. Python version
 
-Use Python 3.10 or newer for the full portfolio. Labs 1 to 5 and Lab 7 use the Python standard library. Lab 6 has additional NLP dependencies.
+Use Python 3.10 or newer for the full portfolio. Labs 1 to 5 and Labs 7 to 8 use the Python standard library. Lab 6 has additional NLP dependencies.
 
 ### 3. Install Lab 6 dependencies
 
@@ -84,6 +85,24 @@ python -m unittest -v
 
 See the Lab 7 README for details.
 
+## Run Lab 8
+
+Open a terminal in the Lab 8 folder:
+
+```bash
+cd "Lab Week 08/Lab 08"
+python student_campus_guide.py
+```
+
+Run the sample queries and tests:
+
+```bash
+python student_campus_guide.py --demo
+python -m unittest -v
+```
+
+See the Lab 8 README for details.
+
 ## Run other labs
 
 Use the README inside each lab folder for its complete run commands and notes. For example, Week 3 search exercises can be run with:
@@ -108,6 +127,10 @@ The saved evaluation files distinguish completed TF IDF runs from embedding runs
 
 Lab 7 is a small rule-based command-line assistant. It cleans student queries, matches keywords to five campus support services and uses BFS on a six-location graph. It is not a trained machine learning model or an official university information service. The report, captured outputs and automated tests are in the Lab 7 folder.
 
+## Lab 8 notes
+
+Lab 8 is a small rule-based Student Campus Guide. It recognizes four services, uses keyword matching and BFS on a six-location graph, and provides a safe fallback for unknown or ambiguous queries. The report, mid-term checklist, captured outputs and automated tests are in the Lab 8 folder.
+
 ## Repository contents
 
 ```text
@@ -126,6 +149,8 @@ Lab 7 is a small rule-based command-line assistant. It cleans student queries, m
 |   `-- Lab 06/
 |-- Lab Week 07/
 |   `-- Lab 07/
+|-- Lab Week 08/
+|   `-- Lab 08/
 |-- README.md
 |-- TASK_CODE_INDEX.md
 |-- NOTICE.md
@@ -142,4 +167,4 @@ This repository is a student learning portfolio. Review the code, assumptions an
 
 ## Current scope
 
-This repository currently includes Labs 1 to 7. Later labs can be added as new weekly folders while keeping the same structure.
+This repository currently includes Labs 1 to 8. Later labs can be added as new weekly folders while keeping the same structure.
