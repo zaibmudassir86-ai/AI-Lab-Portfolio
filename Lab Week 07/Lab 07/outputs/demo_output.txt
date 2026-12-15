@@ -27,7 +27,7 @@ Note: This is a simple educational assistant, not official university advice.
 ========================================================================
 
 Student query: Where can I ask about my exam result?
-Clean tokens: ['ask', 'about', 'exam', 'result']
+Clean tokens: ['ask', 'exam', 'result']
 Detected service: Examination Office
 BFS route: Helpdesk -> Administration Office -> Examination Office
 Path length: 2 edge(s)
