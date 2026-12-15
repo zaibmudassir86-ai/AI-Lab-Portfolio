@@ -1,0 +1,49 @@
+Student query: Where can I get help with registration?
+Clean tokens: ['registration']
+Detected service: Admission Office
+BFS route: Helpdesk -> Admission Office
+Path length: 1 edge(s)
+BFS trace:
+  Visited: Helpdesk | Queue size: 0
+  Visited: Administration Office | Queue size: 1
+  Visited: Admission Office | Queue size: 2
+Assistant: For admission or registration guidance, contact the Admission Office. Confirm current requirements with university staff.
+Note: This is a simple educational assistant, not official university advice.
+========================================================================
+
+Student query: How do I pay my semester fee voucher?
+Clean tokens: ['pay', 'semester', 'fee', 'voucher']
+Detected service: Accounts Office
+BFS route: Helpdesk -> Administration Office -> Accounts Office
+Path length: 2 edge(s)
+BFS trace:
+  Visited: Helpdesk | Queue size: 0
+  Visited: Administration Office | Queue size: 1
+  Visited: Admission Office | Queue size: 2
+  Visited: Examination Office | Queue size: 1
+  Visited: Accounts Office | Queue size: 1
+Assistant: For fee, payment, or voucher questions, contact the Accounts Office. Verify amounts and deadlines with official staff.
+Note: This is a simple educational assistant, not official university advice.
+========================================================================
+
+Student query: Where can I ask about my exam result?
+Clean tokens: ['ask', 'about', 'exam', 'result']
+Detected service: Examination Office
+BFS route: Helpdesk -> Administration Office -> Examination Office
+Path length: 2 edge(s)
+BFS trace:
+  Visited: Helpdesk | Queue size: 0
+  Visited: Administration Office | Queue size: 1
+  Visited: Admission Office | Queue size: 2
+  Visited: Examination Office | Queue size: 1
+Assistant: For examination, result, or transcript questions, contact the Examination Office. Check official notices for confirmed dates.
+Note: This is a simple educational assistant, not official university advice.
+========================================================================
+
+Student query: Can you tell me about the university swimming pool?
+Clean tokens: ['swimming', 'pool']
+Detected topic: Unknown
+Route: Not searched
+Assistant: Sorry, I could not identify the right support service. Please visit the Helpdesk and ask a university staff member. This assistant provides basic guidance only.
+Note: This is a simple educational assistant, not official university advice.
+========================================================================
