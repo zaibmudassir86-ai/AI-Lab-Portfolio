@@ -1,0 +1,17 @@
+Lab 8 Student Campus Guide, undirected graph
+
+Helpdesk
+  |-- Administration Office
+  |      |-- Registration Office
+  |      |-- Accounts Office
+  |
+  |-- Library
+         |-- IT Department
+
+Additional connections:
+  Registration Office <--> Accounts Office
+  Accounts Office <--> IT Department
+
+Nodes (6): Helpdesk, Administration Office, Library,
+           Registration Office, Accounts Office, IT Department
+All edges have equal cost.
