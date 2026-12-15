@@ -19,7 +19,7 @@ A collection of practical assignments for the **BS Artificial Intelligence** cou
 | 07 | Integrated revision | Campus Helpdesk Assistant, keyword matching, BFS, PEAS and tests | [Lab Week 07](Lab%20Week%2007/Lab%2007/) |
 | 08 | Mid-term integrated practical | Student Campus Guide, keyword matching, BFS, PEAS and tests | [Lab Week 08](Lab%20Week%2008/Lab%2008/) |
 
-Each lab folder contains its own README, Python source files, supporting data, captured outputs where available, and a report. The [Python task index](TASK_CODE_INDEX.md) maps practical requirements to source files. The portfolio contains 37 Python source files. See [VERIFICATION.md](VERIFICATION.md) for verification notes.
+Each lab folder contains its own README, Python source files, supporting data, captured outputs where available, and a report. The [Python task index](TASK_CODE_INDEX.md) maps practical requirements to source files. The portfolio contains 39 Python source files. See [VERIFICATION.md](VERIFICATION.md) for verification notes.
 
 ## Quick start
 
