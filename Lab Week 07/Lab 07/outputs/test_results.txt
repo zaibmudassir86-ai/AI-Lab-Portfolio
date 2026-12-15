@@ -1,0 +1,10 @@
+test_all_graph_edges_are_bidirectional (test_campus_helpdesk.CampusHelpdeskTests.test_all_graph_edges_are_bidirectional) ... ok
+test_bfs_returns_shortest_route (test_campus_helpdesk.CampusHelpdeskTests.test_bfs_returns_shortest_route) ... ok
+test_keyword_classification (test_campus_helpdesk.CampusHelpdeskTests.test_keyword_classification) ... ok
+test_text_cleaning_and_tokenization (test_campus_helpdesk.CampusHelpdeskTests.test_text_cleaning_and_tokenization) ... ok
+test_unknown_query_uses_safe_fallback (test_campus_helpdesk.CampusHelpdeskTests.test_unknown_query_uses_safe_fallback) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK
